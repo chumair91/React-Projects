@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* index.css or any global stylesheet */
+.slick-prev {
+  left: -25px !important;
+  z-index: 50;
+}
+.slick-next {
+  right: -15px !important;
+  z-index: 50;
+}
