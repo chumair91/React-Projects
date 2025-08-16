@@ -1,17 +1,21 @@
-import React from 'react'
-import styled from 'styled-components'
+import React, { useState } from 'react'
+import StartGame from './components/StartGame'
+import GamePlay from './components/GamePlay';
 
-const Button=styled.button `
-background-color: black;
-color: white;
-padding: 10px;
-`
+
 const App = () => {
+  const [isGameStarted, setisGameStarted] = useState(true);
+
+  const toggleGamePlay = () => {
+    setisGameStarted(prev => !prev);
+  }
   return (
-    <div>
-      <Button>This is Styled Button</Button>
-    </div>
+    <>
+      {isGameStarted ? <GamePlay /> : <StartGame toggleGamePlay={toggleGamePlay} />}
+      
+    </>
   )
 }
 
-export default App
+export default App;
+
