@@ -1,0 +1,58 @@
+{
+  "hash": "a4bfab68",
+  "configHash": "416b88bd",
+  "lockfileHash": "b4e4bdc2",
+  "browserHash": "4d7ac636",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "5538c1eb",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "a90ccbaa",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "163df9e3",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "6a437870",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "5646d472",
+      "needsInterop": true
+    },
+    "react-slick": {
+      "src": "../../react-slick/lib/index.js",
+      "file": "react-slick.js",
+      "fileHash": "b5cc6fda",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "1d17f116",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-KQZKUFK6": {
+      "file": "chunk-KQZKUFK6.js"
+    },
+    "chunk-BLKU557Q": {
+      "file": "chunk-BLKU557Q.js"
+    }
+  }
+}
