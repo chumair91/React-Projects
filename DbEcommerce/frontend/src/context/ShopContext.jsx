@@ -45,7 +45,7 @@ const ShopContextProvider = (props) => {
 
             }
         }
-        console.log(totalCount);
+        
         setCartCount(totalCount);
          /*Another Approach*/
         // const count=Object.values(cartItems).reduce((total,sizes)=>{

@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = 'AIzaSyAGNehbcfLp8QizO69RXARTCuSKYMUu3WQ'
+const GEMINI_API_KEY = 'my api key'
 
 // Try multiple Gemini models
 const MODEL_ENDPOINTS = [
